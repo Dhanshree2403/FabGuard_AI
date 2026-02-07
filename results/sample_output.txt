@@ -1,0 +1,5 @@
+Input Image: wafer_test_01.png
+Prediction: Particle
+Confidence: 30.92%
+
+Model successfully runs locally and performs inference.

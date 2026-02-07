@@ -1,0 +1,3 @@
+Accuracy: TBD
+Loss: TBD
+Model Size: TBD

@@ -1,0 +1,60 @@
+Project Title: FabGuard AI
+Phase: Phase 1 – Idea & Feasibility
+
+Problem Understanding:
+Semiconductor fabrication involves complex and tightly controlled process steps.
+Microscopic defects introduced during manufacturing can severely affect wafer yield,
+device performance, and long-term reliability. Semiconductor fabs generate large
+volumes of inspection images using optical microscopes, SEM, and AFM tools.
+Traditional manual inspection or centralized cloud-based analysis results in high
+latency, bandwidth bottlenecks, increased infrastructure costs, and poor scalability
+for real-time production environments.
+
+Phase-1 Objective:
+The objective of Phase-1 is to demonstrate the feasibility of an Edge AI–based
+defect classification system capable of analyzing semiconductor wafer and die
+inspection images with low latency and lightweight computation.
+
+Proposed Approach:
+In Phase-1, an edge-first AI approach is adopted using a lightweight Convolutional
+Neural Network (CNN) to classify semiconductor wafer and die inspection images.
+The model performs inference locally, reducing dependency on cloud infrastructure
+and enabling faster decision-making at the inspection point.
+
+Dataset Plan:
+- Collect wafer and die inspection images from publicly available sources
+- Use grayscale (single-channel) images
+- Include multiple defect categories such as crack, scratch, particle, and others
+- Include “clean” and “other” categories
+- Organize dataset into training, validation, and test sets
+- Target minimum of 500 images with balanced class distribution
+
+Model Plan:
+- Use a lightweight CNN architecture
+- Input image size: 224 × 224
+- Convolution and pooling layers for feature extraction
+- Softmax output layer for multi-class classification
+- Focus on low model size and edge-friendly design
+
+Implementation Plan (Phase-1):
+- Prepare dataset and folder structure
+- Design and train CNN model using Python and TensorFlow
+- Evaluate model performance on test images
+- Implement inference script for defect prediction
+- Validate model execution in a local edge-like environment
+
+Expected Outcome:
+- Working CNN model capable of classifying wafer/die defects
+- Demonstration of real-time inference feasibility
+- Proof-of-concept for edge deployment readiness
+
+Future Scope:
+- Model optimization and quantization
+- Porting model using NXP eIQ for i.MX RT series devices
+- Real-time camera-based inspection integration
+- Industrial-scale semiconductor inspection deployment
+
+Conclusion:
+Phase-1 establishes the feasibility of using Edge AI for semiconductor defect
+classification, forming a strong foundation for further optimization and deployment
+in subsequent phases.

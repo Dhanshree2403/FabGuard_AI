@@ -1,0 +1,29 @@
+# Virtual environments
+edgeai_env/
+edgeai310/
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
+# Large ML files
+*.h5
+*.onnx
+*.pb# Ignore dataset images
+dataset/
+
+# Ignore trained models
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+
